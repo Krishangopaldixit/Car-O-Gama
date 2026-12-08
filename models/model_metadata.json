@@ -1,0 +1,61 @@
+{
+  "model_version": "1.0.0",
+  "dataset_version": "cars24_current_clean_v1 (2779 rows) + historical_baseline_v1 (12646 rows)",
+  "selected_algorithm": "XGBoost",
+  "last_trained_utc": "2026-12-08T18:13:31.891599+00:00",
+  "cv_metrics": {
+    "Ridge": {
+      "MAE_INR": 120009.0,
+      "Median_AE_INR": 65309.0,
+      "MAPE_pct": 19.54,
+      "RMSE_INR": 315096.0,
+      "R2": 0.6453
+    },
+    "RandomForest": {
+      "MAE_INR": 102828.0,
+      "Median_AE_INR": 53595.0,
+      "MAPE_pct": 17.1,
+      "RMSE_INR": 267306.0,
+      "R2": 0.7447
+    },
+    "LightGBM": {
+      "MAE_INR": 96969.0,
+      "Median_AE_INR": 48856.0,
+      "MAPE_pct": 15.8,
+      "RMSE_INR": 252104.0,
+      "R2": 0.7729
+    },
+    "XGBoost": {
+      "MAE_INR": 93445.0,
+      "Median_AE_INR": 48010.0,
+      "MAPE_pct": 15.46,
+      "RMSE_INR": 233816.0,
+      "R2": 0.8047
+    }
+  },
+  "temporal_holdout_metrics": {
+    "test_rows": 304,
+    "MAE_INR": 244241.0,
+    "MAPE_pct": 17.96,
+    "R2": 0.6563
+  },
+  "features": [
+    "Brand",
+    "Model",
+    "Variant_Grouped",
+    "Trim_Tier",
+    "City",
+    "Fuel_Type",
+    "Drive_Mode",
+    "Model Year",
+    "Kilometer",
+    "Car_Age",
+    "KM_per_Year"
+  ],
+  "checksums_sha256": {
+    "current_model": "79a2e7a2db65b8f131b34b08b5dec2bd92d9aa4bb08ff8478b0127f835a3cc2b",
+    "quantile_low": "0d85a1d2679f9331cb9fe0e48d115f674733fe737b7f35197ccab53f4f32a4a6",
+    "quantile_high": "86fb7971e9bf6260e83a47d45313d68b076d2bcbc097958ae2eddb6c65058244",
+    "historical_model": "4005d12313714d2506b07611c22b7989355a55fc98f28372db95fcd3baadb7f2"
+  }
+}
