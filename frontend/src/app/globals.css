@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+}

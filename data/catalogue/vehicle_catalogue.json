@@ -1,0 +1,7318 @@
+{
+  "generated_from": "Cars24_Used_Cars_Clean_Data.xls (deduplicated)",
+  "total_records": 2779,
+  "supported_cities": [
+    "Agra",
+    "Ahmedabad",
+    "Bangalore",
+    "Chennai",
+    "Coimbatore",
+    "Hyderabad",
+    "Jaipur",
+    "Kochi",
+    "Kolkata",
+    "Lucknow",
+    "Mumbai",
+    "New-delhi",
+    "Noida",
+    "Pune",
+    "Surat"
+  ],
+  "supported_brands": [
+    "BMW",
+    "Ford",
+    "Honda",
+    "Hyundai",
+    "Kia",
+    "Mahindra",
+    "Maruti",
+    "Renault",
+    "Tata",
+    "Toyota",
+    "Volkswagen"
+  ],
+  "models": [
+    {
+      "brand": "Ford",
+      "model": "Ecosport",
+      "record_count": 162,
+      "support_tier": "supported",
+      "min_year": 2013,
+      "max_year": 2021,
+      "median_price_inr": 419000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Ecosport TITANIUM 1.5L DIESEL",
+          "count": 45,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L PETROL",
+          "count": 18,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L PETROL AT",
+          "count": 15,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L SPORTS(SUNROOF) DIESEL",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Ecosport TITANIUM + 1.5L PETROL AT",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Ecosport TREND 1.5L PETROL",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TREND 1.5L DIESEL",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.0L ECOBOOST",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport AMBIENTE 1.5L PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L DIESEL (OPT)",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport AMBIENTE 1.5L DIESEL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TREND+ 1.5L DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5 SPORTS(SUNROOF) PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM + 1.5L DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.0L ECOBOOST SPORTS(SUNROOF)",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TREND+ 1.0L ECOBOOST",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TREND + 1.5L PETROL AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM + SE 1.5L DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L SIGNATURE EDITION (SUNROOF) DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L SIGNATURE EDITION (SUNROOF) PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANUIM + SE 1.5L PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM 1.5L THUNDER EDTION DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ecosport TITANIUM+ 1.0L ECOBOOST",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Seltos",
+      "record_count": 122,
+      "support_tier": "supported",
+      "min_year": 2019,
+      "max_year": 2025,
+      "median_price_inr": 950000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "SELTOS HTX IVT 1.5 PETROL",
+          "count": 12,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "SELTOS GTX PLUS DCT 1.4 PETROL",
+          "count": 12,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "SELTOS HTX 1.5 PETROL",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "SELTOS GTX PLUS 1.4 PETROL",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTK PLUS 1.5 DIESEL",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTK PLUS 1.5 IMT",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS GTX PLUS AT 1.5 DIESEL",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTK 1.5 PETROL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTE 1.5 PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  X LINE 1.5 TURBO PETROL DCT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTK 1.5 DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX 1.5 DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  HTK 1.5 PETROL MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  GTX PLUS 1.5 DIESEL AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX ANNIVERSARY EDITION 1.5 PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTK PLUS AT 1.5 DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX PLUS 1.5 DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  HTX IVT G",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTE 1.5D IMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX (O)1.5 Petrol MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS GTX AT 1.4 PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  HTE 1.5 PETROL MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  HTX 1.5 DIESEL AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  HTK PLUS 1.5 PETROL MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS GTX AT 1.4 PETROL DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTE 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS GTX 1.4 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS GTK 1.4 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS GTX PLUS 1.5 DIESEL AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS  HTX PLUS 1.5 TURBO PETROL DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTE (O)1.5 Petrol MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX 1.5 DIESEL AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTK PLUS 1.5 DIESEL IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX 1.5 CVT PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX DIESEL 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS HTX 1.5 Diesel MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS X LINE 1.4 PETROL DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SELTOS X LINE 1.5 DIESEL AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Kwid",
+      "record_count": 115,
+      "support_tier": "supported",
+      "min_year": 2016,
+      "max_year": 2024,
+      "median_price_inr": 236000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Kwid RXL",
+          "count": 23,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Kwid RXT 1.0 AMT (O)",
+          "count": 16,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Kwid RXT 1.0 (O)",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Kwid RXT 1.",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Kwid RXT 1.0 AMT",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER 1.0 AMT",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid RXL 1.",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER 1.",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid RXT 0.",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER 1.0 (O)",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER 1.0 AMT (O)",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid RXT 0.8 (O)",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER MT 1.",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER AMT 1.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid 1.0 RXT 02 Anniversary Edition",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid CLIMBER 1.0 AMT Dual Tone ",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid RXL 1.0 AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid NEOTECH RXL 1.0 MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid RXT 02 Anniversary Edition",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kwid RXL(O) 1.0L AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Polo",
+      "record_count": 105,
+      "support_tier": "supported",
+      "min_year": 2010,
+      "max_year": 2021,
+      "median_price_inr": 285000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Polo HIGHLINE1.2L",
+          "count": 28,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Polo GT TSI AT",
+          "count": 15,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Polo TRENDLINE 1.2L PETROL",
+          "count": 13,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Polo COMFORTLINE 1.2L PETROL",
+          "count": 12,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Polo COMFORTLINE 1.2L",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE1.5L",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE DIESEL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo 1.0 GT TSI AT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE 1.6L",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo TRENDLINE 1.0L",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE PLUS 1.0L TSI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo TRENDLINE 1.2L DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo COMFORTLINE 1.0L TSI AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE PLUS 1.0 16 ALLOY",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo COMFORTLINE 1.0L MPI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE PLUS 1.5 16 ALLOY",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Polo HIGHLINE PLUS 1.2(16 ALLOY",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "City",
+      "record_count": 95,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2023,
+      "median_price_inr": 480999,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "City 1.5L I-VTEC V MT",
+          "count": 23,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "City 1.5L I-VTEC SV",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "City 1.5L I-VTEC ZX CVT",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC VX",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC VX CVT",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC S MT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTE V CVT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC V MT 5TH GEN",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC E MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-DTEC V",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-DTEC VX",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC SV CVT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC ZX",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC VX (O) MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-DTEC SV",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC V",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC CORPORATE MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-DTEC ZX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "City 1.5L I-VTEC V MT SUNROOF",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Nexon",
+      "record_count": 93,
+      "support_tier": "supported",
+      "min_year": 2017,
+      "max_year": 2025,
+      "median_price_inr": 630000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "NEXON XM PETROL",
+          "count": 12,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "NEXON XZ PLUS PETROL",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS DIESEL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XM DIESEL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XM SUNROOF PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON PURE 1.2 PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON Fearless Plus S 1.2 Revotron 7DCA Dark Edition",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (HS) PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (O) DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (O) PETROL DARK EDITION",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XMA SUNROOF PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS SUNROOF PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS PETROL DUAL TONE",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS PETROL DUAL TONE",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON Creative Plus (PS) 1.2 iCNG Dual Tone",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON Creative 1.5 Revotorq 6MT Dark Edition",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON CREATIVE+ SUNROOF DCA 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON CREATIVE PLUS S 1.2 REVOTRON 7 DCA",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON CREATIVE PLUS S 1.2 REVOTRON 6 AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON  XZA Plus LUXS Jet",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON CREATIVE PLUS 1.2 REVOTRON 7 DCA DT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON CREATIVE + 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XM PLUS SUNROOF PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XM PLUS SUNROOF DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XE DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XE PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON Smart Plus 1.2 Revotron 6 AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON Pure Plus 1.2 Petrol 6MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON Pure S 1.2 Revotron 6AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON SMART+ 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON FEARLESS 1.2 REVOTRON 6 MT DT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON FEARLESS PURPLE + SUNROOF DCA DUAL TONE 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON FEARLESS PURPLE + SUNROOF DUAL TONE 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (HS) DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (HS) PETROL DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XT PLUS PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XMA PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (PREMIUM) PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (PREMIUM) KAZIRANGA PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (O) PETROL DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (O) PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS (LUXURY) KAZIRANGA PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS DIESEL SUNROOF",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS DIESEL DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS SUNROOF DARK DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS PETROL SUNROOF DARK EDITION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS PETROL SUNROOF",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZ PLUS PETROL KAZIRANGA",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS PETROL DARK EDITION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS (O) PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS SUNROOF DARK PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEXON XZA PLUS SUNROOF DUAL TONE PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Tiago",
+      "record_count": 92,
+      "support_tier": "supported",
+      "min_year": 2016,
+      "max_year": 2025,
+      "median_price_inr": 349500,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Tiago XT PETROL",
+          "count": 22,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Tiago XZ PETROL",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Tiago XZ PLUS PETROL",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Tiago XZA PETROL",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Tiago XM PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XE PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XT CNG",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XT (O) PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XZA PLUS PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIAGO NRG XZ MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XZ PLUS CNG",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XM CNG",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIAGO NRG XZ AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XZ DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIAGO NRG PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIAGO NRG  NRG XZA CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIAGO NRG XT MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XT DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XE DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XT RHYTHM PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Tiago XZ iCNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Amaze",
+      "record_count": 89,
+      "support_tier": "supported",
+      "min_year": 2013,
+      "max_year": 2024,
+      "median_price_inr": 352000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Amaze 1.2L I-VTEC S",
+          "count": 34,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC VX CVT",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC VX",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Amaze 1.5L I-DTEC S",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.5L I-DTEC E",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC SX",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC E",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC V",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.5L I-DTEC V CVT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC EX",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC S AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC S CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC S OPT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.2L I-VTEC V CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.5L I-DTEC SX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.5L I-DTEC V",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Amaze 1.5L I-DTEC VX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Figo",
+      "record_count": 71,
+      "support_tier": "supported",
+      "min_year": 2010,
+      "max_year": 2021,
+      "median_price_inr": 200000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Figo Aspire TITANIUM 1.2 PETROL",
+          "count": 14,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Figo Aspire TREND 1.2 PETROL",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo TITANIUM 1.2 PETROL",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo EXI 1.4 DIESEL",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo ZXI 1.4 DIESEL",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo ZXI 1.2 PETROL",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire TITANIUM1.5 DIESEL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo TITANIUM 1.4 DIESEL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire TITANIUM 1.5 PETROL AT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire 1.5 BASE DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire AMBIENTE 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire TITANIUM 1.5 DIESEL SPORTS EDITION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire TITANIUM PLUS 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo LXI 1.4 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo Aspire TREND 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Figo EXI 1.2 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Etios",
+      "record_count": 71,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2018,
+      "median_price_inr": 211000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Etios G",
+          "count": 24,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Etios Liva GD",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Etios GD",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios V",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios Liva G",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios CROSS 1.2 G",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios Liva V",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios J",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios CROSS 1.5 V",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios CROSS 1.4 VD",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios Liva VX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios VD",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios VX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios VX PLATINUM",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Etios VX-D",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Sonet",
+      "record_count": 66,
+      "support_tier": "supported",
+      "min_year": 2020,
+      "max_year": 2025,
+      "median_price_inr": 777500,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "SONET HTX 1.0 IMT",
+          "count": 14,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "SONET GTX PLUS 1.5 AT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET GTX PLUS 1.0 IMT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK PLUS 1.",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK (O) 1.2 Petrol MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK 1.",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET GTX PLUS 1.",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX 1.",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX 1.0 DCT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTE 1.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX 1.5 AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK PLUS 1.0 DCT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX 1.0 TURBO PETROL IMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX PLUS 1.5 DIESEL IMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK 1.5 DIESEL IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET \t HTX 1.0 TURBO DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET GTX PLUS 1.0 TURBO PETROL DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET GTX PLUS 1.5 IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET GTX Plus 1.0 Turbo Petrol DCT Dual Tone",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK Plus (O) 1.2 Petrol MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK PLUS 1.5 IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK PLUS 1.5 AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK PLUS 1.0 TURBO PETROL IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTK PLUS 1.0 IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX 1.5D IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET HTX ANNIVERSARY EDITION 1.5 AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "SONET X LINE 1.5 AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Grand I10",
+      "record_count": 56,
+      "support_tier": "supported",
+      "min_year": 2013,
+      "max_year": 2025,
+      "median_price_inr": 340500,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Grand i10 SPORTZ 1.2 KAPPA VTVT",
+          "count": 21,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Grand i10 MAGNA 1.2 KAPPA VTVT",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "GRAND I10 NIOS SPORTZ 1.2 KAPPA VTVT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Grand i10 ASTA AT 1.2 KAPPA VTVT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Grand i10 MAGNA AT 1.2 KAPPA VTVT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "GRAND I10 NIOS MAGNA 1.2 KAPPA VTVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Grand i10 ASTA (O) 1.2 KAPPA VTVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Grand i10 ASTA 1.2 KAPPA VTVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Grand i10 SPORTZ (O) 1.2 KAPPA VTVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "GRAND I10 NIOS SPORTZ AMT 1.2 KAPPA VTVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "GRAND I10 NIOS ERA 1.2 KAPPA VTVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "GRAND I10 NIOS ASTA 1.2 KAPPA VTVT CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "GRAND I10 NIOS ASTA 1.2 KAPPA VTVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Grand i10 SPORTZ (O) AT 1.2 KAPPA VTVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Xuv300",
+      "record_count": 53,
+      "support_tier": "supported",
+      "min_year": 2019,
+      "max_year": 2024,
+      "median_price_inr": 690000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "XUV300 W8 (O) 1.2 PETROL",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8 1.5 DIESEL",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W6 1.2 PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W6 1.2 PETROL AMT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8 1.2 PETROL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W4 1.2 PETROL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W6 1.5 Diesel",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8 (O) 1.5 DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8 (O) 1.2 PETROL AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W6 1.5 DIESEL AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8 (O) 1.5 DIESEL AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W6 1.5 Sunroof Diesel",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W4 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8 (O) 1.5 DIESEL AMT DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV300 W8(O) 1.2 PETROL DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Swift",
+      "record_count": 50,
+      "support_tier": "supported",
+      "min_year": 2013,
+      "max_year": 2024,
+      "median_price_inr": 386000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Swift VXI",
+          "count": 19,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Swift VXI AMT",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift VDI",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift LXI",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift LXI (O)",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift ZXI",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift ZXI AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift VDI AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift VDI ABS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift LDI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift VXI O",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift ZDI AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift VXi",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift ZXI PLUS DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Swift ZXi Plus Dual Tone AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Elite I20",
+      "record_count": 49,
+      "support_tier": "supported",
+      "min_year": 2014,
+      "max_year": 2020,
+      "median_price_inr": 390000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Elite i20 ASTA 1.",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 ASTA 1.2 (O)",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 MAGNA EXECUTIVE 1.",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 SPORTZ 1.",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 SPORTZ PLUS 1.",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 MAGNA PLUS 1.",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 ASTA 1.2 DUAL TONE",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 ASTA 1.2  CVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 ASTA 1.4 CRDI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 SPORTZ PLUS 1.2 DUAL TONE",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 SPORTZ 1.4 CRDI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 ERA 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 ASTA 1.4 CRDI DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 MAGNA 1.4 CRDI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 MAGNA 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 SPORTZ 1.2 (O)",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Elite i20 SPORTZ PLUS  1.2 CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Xuv500",
+      "record_count": 46,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2021,
+      "median_price_inr": 554000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "XUV500 W",
+          "count": 28,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "XUV500 W10 AT",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W10 AWD AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W11 AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W7 AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W9 AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W10 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W4 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV500 W8 AWD",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Jazz",
+      "record_count": 45,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2020,
+      "median_price_inr": 347000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Jazz 1.2L I-VTEC V AT",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC SV",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC V",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC VX",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC S",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC VX CVT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC X",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC E",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.2L I-VTEC ZX CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.5L I-DTEC SV",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Jazz 1.5L I-DTEC V",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Duster",
+      "record_count": 45,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2021,
+      "median_price_inr": 369000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Duster 85 PS RXL DIESEL",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Duster 110 PS RXZ DIESEL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster 110 PS RXZ 4X2 AMT DIESEL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXZ 1.5 PETROL MT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXL PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster 85 PS RXS MT DIESEL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster 110 PS RXL DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster 85 PS RXE DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXS 1.5 PETROL MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXS PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXE PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster 110 PS RXS MT DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster 85 PS RXL PLUS DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXE 1.6 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXS 1.3 TURBO PETROL CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXS CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Duster RXZ 1.3 TURBO PETROL CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Vento",
+      "record_count": 41,
+      "support_tier": "supported",
+      "min_year": 2010,
+      "max_year": 2020,
+      "median_price_inr": 285000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Vento HIGHLINE 1.6 MPI",
+          "count": 12,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Vento HIGHLINE DIESEL 1.",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento HIGHLINE PETROL AT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento HIGHLINE 1.5 AT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento COMFORTLINE DIESEL 1.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento 1.2 TSI HIGHLINE PLUS AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento HIGHLINE PLUS 1.2 AT 16 ALLOY",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento COMFORTLINE TSI AT PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento COMFORTLINE 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento COMFORTLINE 1.5 AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento HIGHLINE PLUS 1.0L TSI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento HIGHLINE PLUS 1.5 AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento TRENDLINE 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vento TRENDLINE DIESEL 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Ameo",
+      "record_count": 40,
+      "support_tier": "supported",
+      "min_year": 2016,
+      "max_year": 2019,
+      "median_price_inr": 381000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Ameo COMFORTLINE 1.2L",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo HIGHLINE1.2L",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo HIGHLINE PLUS 1.0L 16 ALLOY",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo HIGHLINE DSG 1.5 DIESEL ",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo TRENDLINE 1.5L",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo TRENDLINE 1.2L",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo HIGHLINE PLUS 1.5L AT 16 ALLOY",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo HIGHLINE1.5L",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo TRENDLINE 1.0L",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo COMFORTLINE 1.0L",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo GT LINE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Ameo HIGHLINE1.2L PLUS 16 ALLOY",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Altroz",
+      "record_count": 39,
+      "support_tier": "supported",
+      "min_year": 2019,
+      "max_year": 2025,
+      "median_price_inr": 552000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "ALTROZ XE PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ DIESEL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ PLUS PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ Racer R",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XT PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XE PLUS PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ  XZ PLUS (S) ",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ Accomplished Plus S Petrol 6DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XT DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XM PLUS SUNROOF CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XM PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XM PLUS CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ + SUNROOF",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XTA DARK EDTION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ PLUS DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ PLUS PETROL DARK EDITION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ Plus (S) LUX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZ Plus i-Turbo (S) Dark Edition",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZA Lux",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "ALTROZ XZA PLUS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Triber",
+      "record_count": 38,
+      "support_tier": "supported",
+      "min_year": 2019,
+      "max_year": 2025,
+      "median_price_inr": 469500,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "TRIBER RXZ",
+          "count": 18,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "TRIBER RXT",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TRIBER RXZ AMT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TRIBER RXL MT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TRIBER RXE MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TRIBER Techno",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Glanza",
+      "record_count": 36,
+      "support_tier": "supported",
+      "min_year": 2019,
+      "max_year": 2024,
+      "median_price_inr": 555000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Glanza G",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Glanza V CVT",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza S",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza V",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza E",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza V AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza G AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza G ISG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza G E-CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza G CVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Glanza S AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "3 Series",
+      "record_count": 35,
+      "support_tier": "supported",
+      "min_year": 2010,
+      "max_year": 2021,
+      "median_price_inr": 840000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "3 Series 320d",
+          "count": 14,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "3 Series 320D LUXURYLINE",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 320D GT LUXURY LINE",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 320d Luxury Line",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 320D SPORTLINE",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 SERIES GRAN LIMOUSINE 330Li LUXURY LINE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series  GT 320d Luxury Line",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 320 D EXCLUSIVE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 320i",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 325i",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "3 Series 330I",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Xuv700",
+      "record_count": 35,
+      "support_tier": "supported",
+      "min_year": 2021,
+      "max_year": 2025,
+      "median_price_inr": 1590000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "XUV700 AX 7 LUXURY D AT 7 STR",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 7 LUXURY P AT 7 STR",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 5 P MT 5 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 5 D MT 7 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 5 P AT 5 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 7 LUXURY D MT 7 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 7 LUXURY D AWD AT 7 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 3 P MT 5 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 MX P MT 5 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 7 P AT 7 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 5 D AT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 5 P MT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX 7 D MT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX3 D MT 5 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 AX7 Petrol MT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "XUV700 MX Petrol MT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Creta",
+      "record_count": 34,
+      "support_tier": "supported",
+      "min_year": 2015,
+      "max_year": 2023,
+      "median_price_inr": 735000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Creta E PLUS 1.6 PETROL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX PLUS 1.6 PETROL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta S 1.5 PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX PLUS AT 1.6 PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX (O) 1.4 TURBO DCT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta S 1.4 DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX AT 1.6 PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta EX 1.5 PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta E 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta E PLUS 1.4 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta S 1.6 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX (O) 1.6 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta S PLUS KNIGHT 1.5 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta S PLUS 1.4 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX (O) IVT 1.5 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX AT 1.6 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX 1.6 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX 1.6 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Creta SX EXECUTIVE 1.5 PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Alto 800",
+      "record_count": 32,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2019,
+      "median_price_inr": 178000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Alto 800 LXI",
+          "count": 25,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Alto 800 VXI",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Alto 800 LX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Alto 800 LXI CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Alto 800 VXI O",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Celerio",
+      "record_count": 32,
+      "support_tier": "supported",
+      "min_year": 2014,
+      "max_year": 2024,
+      "median_price_inr": 330000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Celerio VXI AMT",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio ZXI",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio VXI",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio ZXI AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio ZXI AMT (O)",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio VXI CNG",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio LXI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio X ZXI AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio X ZXI (O) AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio ZXI PLUS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Celerio ZXI PLUS AGS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Baleno",
+      "record_count": 31,
+      "support_tier": "supported",
+      "min_year": 2015,
+      "max_year": 2023,
+      "median_price_inr": 429000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Baleno DELTA PETROL 1.",
+          "count": 17,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Baleno ALPHA PETROL 1.",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Baleno ZETA PETROL 1.",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Baleno DELTA CVT PETROL 1.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Baleno ZETA CVT PETROL 1.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Baleno ALPHA DIESEL 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Baleno ALPHA CVT PETROL 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Kiger",
+      "record_count": 31,
+      "support_tier": "supported",
+      "min_year": 2021,
+      "max_year": 2024,
+      "median_price_inr": 487000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Kiger RXE MT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXT (O) AMT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXT (O) MT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXZ MT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXZ TURBO MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXZ TURBO CVT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXT MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXT AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXL MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXT MT DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXZ AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kiger RXZ AMT DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Wr-V",
+      "record_count": 30,
+      "support_tier": "supported",
+      "min_year": 2017,
+      "max_year": 2019,
+      "median_price_inr": 450000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "WR-V 1.5L I-DTEC VX MT",
+          "count": 12,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "WR-V 1.2L I-VTEC VX MT",
+          "count": 11,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "WR-V 1.2L I-VTEC S MT",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "WR-V 1.5L I-DTEC V MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Crysta",
+      "record_count": 30,
+      "support_tier": "supported",
+      "min_year": 2016,
+      "max_year": 2024,
+      "median_price_inr": 1579000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Innova Crysta 2.4 VX 7 STR",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 ZX AT 7 STR",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 G 7 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 VX 8 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 GX 8 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 GX 8STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 G 8 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.7 GX 7 STR MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 GX 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 GX AT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.4 VX 8STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.7 VX 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.7 ZX AT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.8 GX AT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova Crysta 2.8 GX AT 8 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Verna",
+      "record_count": 28,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2024,
+      "median_price_inr": 600000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Verna 1.6 VTVT SX",
+          "count": 9,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna FLUIDIC 1.6 CRDI SX",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna SX 1.5 l MPI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna SX 1.5 VTVT IVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna 1.6 SX (O) CRDI MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna 1.6 VTVT SX AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna 1.6 CRDI SX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna 1.4 EX CRDI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna FLUIDIC 1.4 VTVT CX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna 1.6 VTVT SX O",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna FLUIDIC 1.6 CRDI SX AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna S MT 1.5 MPI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna SX (O) 1.5 VTVT IVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna SX (O) 1.0 TURBO DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna SX (O)1.5 VTVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Verna SX (O)1.5 MPi",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Thar",
+      "record_count": 28,
+      "support_tier": "supported",
+      "min_year": 2016,
+      "max_year": 2024,
+      "median_price_inr": 1090000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Thar LX PETROL HT 4WD AT",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX HARD TOP 4WD MT",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX P 2WD AT HT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX  P 4WD AT CONVERTIBLE",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX HT PETROL 4WD MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar CRDE 4X4 AC",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX D AT 4WD HT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX D 4WD AT CONVERTIBLE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Thar LX D 4WD MT CONVERTIBLE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Brio",
+      "record_count": 26,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2018,
+      "median_price_inr": 214500,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Brio S MT",
+          "count": 14,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Brio E MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Brio VX MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Brio VX AT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Brio V MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Brio S(O) MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Eon",
+      "record_count": 26,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2018,
+      "median_price_inr": 178000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Eon ERA +",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Eon MAGNA +",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Eon D-LITE+",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Eon 1.0 MAGNA +",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Eon ERA + SE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Eon MAGNA",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Eon SPORTZ",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Carens",
+      "record_count": 26,
+      "support_tier": "supported",
+      "min_year": 2022,
+      "max_year": 2025,
+      "median_price_inr": 1121000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "CARENS PRESTIGE PLUS 1.4 PETROL 7 STR",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS LUXURY PLUS 1.5 DIESEL AT 6 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS PRESTIGE 1.5 PETROL 7 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS LUXURY PLUS 1.5 DIESEL AT 7 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS PRESTIGE PLUS 1.5 PETROL IMT 7 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS LUXURY PLUS 1.4 PETROL DCT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS  PRESTIGE 1.5 TURBO PETROL IMT 7 STR ",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS Gravity 1.5 Petrol MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS LUXURY PLUS 1.5 IMT PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS LUXURY PLUS 1.5 DIESEL 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS LUXURY PLUS 1.4 PETROL 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS PRESTIGE 1.5 DIESEL IMT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS PRESTIGE 1.4 PETROL 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS PRESTIGE PLUS 1.5 PETROL DCT 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "CARENS Premium (O) 1.5 Petrol 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Carens Clavis HTK 1.5 Diesel MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Tigor",
+      "record_count": 26,
+      "support_tier": "supported",
+      "min_year": 2017,
+      "max_year": 2023,
+      "median_price_inr": 401000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "TIGOR XZ (O) PETROL",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XE PETROL",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XZA PLUS PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XZ PLUS PETROL",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XZ PLUS CNG",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XZ CNG",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XZ PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XM PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XM CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XT PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TIGOR XZA PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Urban Cruiser",
+      "record_count": 25,
+      "support_tier": "supported",
+      "min_year": 2020,
+      "max_year": 2024,
+      "median_price_inr": 729000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "URBAN CRUISER HIGH GRADE MT",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER PREMIUM GRADE MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER HYRYDER S AT NEO DRIVE",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER HIGH GRADE AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER PREMIUM GRADE AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Urban Cruiser Taisor V 1.0 Petrol MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER HYRYDER G NEO DRIVE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER HYRYDER E NEO DRIVE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER MID GRADE MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER MID GRADE AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "URBAN CRUISER HYRYDER V AT NEO DRIVE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Urban Cruiser Taisor V 1.0 Petrol AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "I10",
+      "record_count": 23,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2016,
+      "median_price_inr": 161000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "i10 MAGNA 1.",
+          "count": 17,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "i10 SPORTZ 1.",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i10 ERA 1.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Wagon R",
+      "record_count": 23,
+      "support_tier": "supported",
+      "min_year": 2013,
+      "max_year": 2018,
+      "median_price_inr": 198000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Wagon R 1.0 VXI",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R 1.0 LXI",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R 1.0 VXI AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R 1.0 LXI CNG",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R Stingray VXI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R 1.0 VXI OPT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R 1.0 VXI+",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Wagon R Stingray LXI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "X1",
+      "record_count": 22,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2025,
+      "median_price_inr": 1342000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "X1 sDrive 20d x Line",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 SDRIVE 20D",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 sDrive18i M Sport",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 sDrive20d",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 SDRIVE 18I",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 sDrive 20d Expedition",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 XDRIVE20D M SPORT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 SDRIVE20D EXPEDITION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "X1 sDrive20i xLine",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Vitara Brezza",
+      "record_count": 22,
+      "support_tier": "supported",
+      "min_year": 2016,
+      "max_year": 2022,
+      "median_price_inr": 575000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Vitara Brezza ZDI PLUS",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza VXI",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza LXI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZDI AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZDI PLUS DUAL TONE",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZXI PLUS DUAL TONE",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza VXI AT SHVS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza LDI (O)",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza VDI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZDI PLUS AT DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZXI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZXI AT SHVS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Vitara Brezza ZXI PLUS",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Punch",
+      "record_count": 22,
+      "support_tier": "supported",
+      "min_year": 2021,
+      "max_year": 2025,
+      "median_price_inr": 558000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "PUNCH ADVENTURE MT",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH PURE MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH ADVENTURE AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH CREATIVE  AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH CREATIVE  MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH ACCOMPLISHED DAZZLE SUNROOF CNG MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH ACCOMPLISHED AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH ACCOMPLISHED MT CNG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "PUNCH Adventure Plus",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Kuv100",
+      "record_count": 21,
+      "support_tier": "supported",
+      "min_year": 2015,
+      "max_year": 2018,
+      "median_price_inr": 199000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Kuv100 K8 6 STR",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K6 PLUS 6 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K8 5 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K6 D 6 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K4 6 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K4 D 6 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K2 TRIP D",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K2 PLUS 6 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K2 D 6 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K6 PLUS 5 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K6 5 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K8 D 5 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Kuv100 K8 D 6 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Taigun",
+      "record_count": 21,
+      "support_tier": "supported",
+      "min_year": 2021,
+      "max_year": 2025,
+      "median_price_inr": 952999,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "TAIGUN TOPLINE 1.0 TSI AT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN TOPLINE 1.0 TSI MT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN COMFORTLINE 1.0 TSI MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN HIGHLINE 1.0 TSI MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN GT 1.5 TSI MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN  GT PLUS 1.5 TSI MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN GT PLUS 1.5 TSI DSG",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN GT TSI 1.5 DSG ",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "TAIGUN HIGHLINE 1.0 TSI AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "5 Series",
+      "record_count": 20,
+      "support_tier": "supported",
+      "min_year": 2010,
+      "max_year": 2022,
+      "median_price_inr": 913000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "5 Series 520D 2.",
+          "count": 8,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 530D M SPORT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 520D LUXURY LINE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 520D",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 520D M SPORT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 523I",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 525D 2.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 525D",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 525D 3.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 530 i sports line",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 530I M SPORT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "5 Series 530i M Sport",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "New I20",
+      "record_count": 20,
+      "support_tier": "supported",
+      "min_year": 2020,
+      "max_year": 2023,
+      "median_price_inr": 616000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "NEW I20 SPORTZ 1.2 MT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 MAGNA 1.2 MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 ASTA (O) 1.2 AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 SPORTZ 1.2 AT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 ASTA 1.2 MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 N LINE N8 1.0 TURBO GDI DCT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 ASTA (O) 1.2 IVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 ASTA 1.0 GDI TURBO DCT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 ASTA(O) 1.5 CRDI DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 SPORTZ 1.0T GDI IMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "NEW I20 Sportz 1.2 IVT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Fortuner",
+      "record_count": 20,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2024,
+      "median_price_inr": 2021500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Fortuner 2.8 4X2 MT",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 2.8 4X4 AT",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 3.0 4X2 AT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 3.0 4X4 MT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 2.8 4X2 AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 2.8 4X4 MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 3.0 4X2 MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 4X2 AT 2.8 LEGENDER",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 4X2 MT 2.8 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Fortuner 4X4 AT 2.8 DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Dzire",
+      "record_count": 19,
+      "support_tier": "supported",
+      "min_year": 2017,
+      "max_year": 2023,
+      "median_price_inr": 484999,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Dzire VXI",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Dzire VXI AMT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Dzire ZXI PLUS",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Dzire ZXI AMT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Dzire ZXI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Dzire ZDI AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Corolla",
+      "record_count": 19,
+      "support_tier": "supported",
+      "min_year": 2008,
+      "max_year": 2017,
+      "median_price_inr": 401999,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Corolla Altis G PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Corolla Altis VL CVT PETROL",
+          "count": 6,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Corolla Altis G CVT PETROL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Corolla Altis G DIESEL",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Corolla Altis G AT PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Corolla Altis GL PETROL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Corolla Altis J DIESEL",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "I20",
+      "record_count": 18,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2018,
+      "median_price_inr": 280000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "i20 Active 1.2 S",
+          "count": 5,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 SPORTZ 1.",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 SPORTZ 1.4 CRDI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 Active 1.2 SX",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 ASTA 1.4 CRDI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 ERA 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 Active 1.4 SX",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 MAGNA 1.4 CRDI",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "i20 MAGNA 1.",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova",
+      "record_count": 18,
+      "support_tier": "supported",
+      "min_year": 2011,
+      "max_year": 2015,
+      "median_price_inr": 503500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Innova 2.5 GX 7 STR",
+          "count": 4,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova 2.5 VX 7 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova 2.5 GX 8 STR",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova G1 2.",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova 2.5 VX 8 STR",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova 2.5 G 8 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova 2.5 G4 8 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova V 2.5 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Innova VX 2.5 7 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Yaris",
+      "record_count": 17,
+      "support_tier": "supported",
+      "min_year": 2018,
+      "max_year": 2021,
+      "median_price_inr": 494000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "YARIS J CVT",
+          "count": 7,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "YARIS G MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "YARIS J MT",
+          "count": 3,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "YARIS VX CVT",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "YARIS V MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "YARIS VX MT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Alto K10",
+      "record_count": 15,
+      "support_tier": "supported",
+      "min_year": 2012,
+      "max_year": 2025,
+      "median_price_inr": 204000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Alto K10 VXI",
+          "count": 10,
+          "support_tier": "full_variant"
+        },
+        {
+          "name": "Alto K10 LXI",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Alto K10 LXI (O)",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Alto K10 LXi(O)",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Alto K10 VXI AMT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Harrier",
+      "record_count": 15,
+      "support_tier": "supported",
+      "min_year": 2020,
+      "max_year": 2024,
+      "median_price_inr": 1258000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Harrier XZA 2.0L",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XZA PLUS 2.0L",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XT PLUS 2.0L KRYOTEC DARK EDITON",
+          "count": 2,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier FEARLESS PLUS DARK EDITION AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XM 2.0L KRYOTEC",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XE 2.0L KRYOTEC",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier FEARLESS PLUS DUAL TONE AT",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XZ 2.0L",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XZ SUNROOF 2.0L DUAL TONE",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XZ PLUS 2.0L",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XZA + O 2.0L RED DARK EDITION 5 STR",
+          "count": 1,
+          "support_tier": "model_fallback"
+        },
+        {
+          "name": "Harrier XZA PLUS 2.0L KRYOTEC HALO EDITION",
+          "count": 1,
+          "support_tier": "model_fallback"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Bolero",
+      "record_count": 13,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2024,
+      "median_price_inr": 674000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "BOLERO NEO N10 R",
+          "count": 5,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BOLERO NEO N ",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BOLERO NEO N 10 (O)",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Bolero 2WD 7 SEATER",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Bolero B6 (O)",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Bolero POWER PLUS SLE",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Bolero SLE BS IV",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Bolero SLX BS IV",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Bolero ZLX BS IV",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Swift Dzire",
+      "record_count": 13,
+      "support_tier": "unsupported",
+      "min_year": 2013,
+      "max_year": 2021,
+      "median_price_inr": 293000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Swift Dzire VXI",
+          "count": 9,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Swift Dzire TOUR S-CNG",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Swift Dzire VDI",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Swift Dzire VXI (O)",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Swift Dzire ZXI",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Freestyle",
+      "record_count": 12,
+      "support_tier": "unsupported",
+      "min_year": 2018,
+      "max_year": 2021,
+      "median_price_inr": 427500,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "FREESTYLE TITANIUM 1.5 DIESEL",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "FREESTYLE TREND PLUS 1.2 PETROL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "FREESTYLE TITANIUM 1.2 PETROL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "FREESTYLE FLAIR EDITION 1.2 PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "FREESTYLE AMBIENTE 1.2 PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "FREESTYLE TITANIUM PLUS 1.2 PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "FREESTYLE TITANIUM PLUS 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "New",
+      "record_count": 12,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2021,
+      "median_price_inr": 262000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "New Figo TITANIUM 1.2 PETROL MT",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Figo TREND 1.2 PETROL",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Figo AMBIENTE 1.2 PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Figo AMBIENTE 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Figo TITANIUM BLU 1.5 DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Figo TITANIUM PLUS 1.2 PETROL AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Figo TITANIUM1.5 DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Venue",
+      "record_count": 12,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2022,
+      "median_price_inr": 585500,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "VENUE S 1.",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VENUE SX 1.0 TURBO",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VENUE SX PLUS 1.0 TURBO DCT",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VENUE S 1.0 TURBO DCT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VENUE SX 1.0 (O) TURBO",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VENUE SX 1.0 TURBO IMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Tuv300",
+      "record_count": 12,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2019,
+      "median_price_inr": 430500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "TUV300 T8 AMT",
+          "count": 6,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "TUV300 T",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "TUV300 T10 DUAL TONE",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "TUV300 T6 PLUS",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Ciaz",
+      "record_count": 12,
+      "support_tier": "unsupported",
+      "min_year": 2014,
+      "max_year": 2022,
+      "median_price_inr": 457499,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Ciaz DELTA 1.4 MT PETROL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz VXI+",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz VXI",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz ALPHA  AT 1.4  PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz ALPHA DIESEL 1.",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz DELTA AT 1.5 SHVS PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz DELTA 1.5 SHVS MT PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz SIGMA 1.5 SHVS MT  PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ciaz ZXI",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Ertiga",
+      "record_count": 11,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2024,
+      "median_price_inr": 633000,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Ertiga VXI",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga ZXI",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga   VXI (O) CNG",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga VXI CNG",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga VXI AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga VXI SHVS",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga ZDI SHVS",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga ZXI+ AT SHVS",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ertiga ZXI+ SHVS",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "New Wagon-R",
+      "record_count": 11,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2024,
+      "median_price_inr": 389000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "New Wagon-R VXI 1.",
+          "count": 7,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Wagon-R VXI CNG 1.",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Wagon-R LXI CNG (O) 1.",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "New Wagon-R ZXI 1.2 AMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Safari",
+      "record_count": 11,
+      "support_tier": "unsupported",
+      "min_year": 2016,
+      "max_year": 2022,
+      "median_price_inr": 1170000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Safari XZA PLUS",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Safari Storme 2.2 VX 4X",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Safari Storme 2.2 EX 4X",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Safari XMA",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Safari XT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Safari XZ PLUS",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Safari XZ PLUS DARK EDITION",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Xcent",
+      "record_count": 10,
+      "support_tier": "unsupported",
+      "min_year": 2014,
+      "max_year": 2017,
+      "median_price_inr": 281500,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Xcent S (O) 1.",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Xcent S 1.",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Xcent SX 1.",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Xcent BASE 1.",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Xcent E+",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Xcent SX AT 1.2 (O)",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Marazzo",
+      "record_count": 10,
+      "support_tier": "unsupported",
+      "min_year": 2018,
+      "max_year": 2020,
+      "median_price_inr": 538500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "MARAZZO M2 8 STR",
+          "count": 6,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "MARAZZO M4 7 STR",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "MARAZZO M2 7STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "MARAZZO M6 8 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Scorpio",
+      "record_count": 10,
+      "support_tier": "unsupported",
+      "min_year": 2010,
+      "max_year": 2023,
+      "median_price_inr": 859500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Scorpio VLX 2WD",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Scorpio S11 2WD",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SCORPIO CLASSIC S 7STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SCORPIO CLASSIC S11 7STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Scorpio S",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Scorpio LX",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Scorpio S10 2WD INTELLI-HYBRID",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Scorpio S6 PLUS",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "S",
+      "record_count": 10,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2024,
+      "median_price_inr": 338500,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "S PRESSO VXI+",
+          "count": 5,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "S PRESSO VXI",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "S Cross ZETA 1.",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "S PRESSO VXI (O)",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "S PRESSO VXI AMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "New Santro",
+      "record_count": 9,
+      "support_tier": "unsupported",
+      "min_year": 2018,
+      "max_year": 2022,
+      "median_price_inr": 355000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "NEW SANTRO SPORTZ MT",
+          "count": 5,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "NEW SANTRO MAGNA",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "NEW SANTRO SPORTZ AMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "NEW SANTRO SPORTZ CNG",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "NEW SANTRO SPORTZ EXECUTIVE MT CNG",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Alto",
+      "record_count": 9,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2021,
+      "median_price_inr": 244000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Alto VXI",
+          "count": 5,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Alto LXI CNG",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Alto LXI",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Alto LX",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Virtus",
+      "record_count": 9,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2024,
+      "median_price_inr": 968000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "VIRTUS TOPLINE TSI 1.0 AT",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VIRTUS COMFORTLINE TSI 1.0 MT",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VIRTUS HIGHLINE TSI 1.0 AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VIRTUS HIGHLINE TSI 1.0 MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "VIRTUS TOPLINE TSI 1.0 MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Br-V",
+      "record_count": 8,
+      "support_tier": "unsupported",
+      "min_year": 2016,
+      "max_year": 2018,
+      "median_price_inr": 476500,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "BR-V 1.5L I- DTEC V",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BR-V 1.5L I-VTEC V",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BR-V 1.5L I-VTEC V CVT",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BR-V 1.5L I-VTEC VX",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Kuv",
+      "record_count": 8,
+      "support_tier": "unsupported",
+      "min_year": 2017,
+      "max_year": 2018,
+      "median_price_inr": 247500,
+      "fuels": [
+        "CNG",
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "KUV 100 NXT K2 P 6 STR",
+          "count": 4,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "KUV 100 NXT K2 D 6S",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "KUV 100 NXT K4+ D 6 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "KUV 100 NXT K8 D 6 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "KUV 100 NXT K8 P 6 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "X3",
+      "record_count": 7,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2017,
+      "median_price_inr": 1106000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "X3 XDRIVE 20D",
+          "count": 5,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "X3 X DRIVE 20D X-Line",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "X3 XDRIVE30D M SPORT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Aura",
+      "record_count": 7,
+      "support_tier": "unsupported",
+      "min_year": 2020,
+      "max_year": 2023,
+      "median_price_inr": 461000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "AURA S 1.",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "AURA SX 1.2 CNG",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "AURA SX 1.",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "AURA SX PLUS 1.2 AMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "AURA SX+ 1.0 TURBO GDI MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Civic",
+      "record_count": 6,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2019,
+      "median_price_inr": 1076000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Civic 1.8L I-VTEC ZX CVT",
+          "count": 6,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "record_count": 5,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2016,
+      "median_price_inr": 1450000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "X5 XDRIVE30D DESIGN PURE 5 STR",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "X5 3.0 D",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "X5 XDRIVE 30 D",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "X5 xDrive 30d",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Eeco",
+      "record_count": 5,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2022,
+      "median_price_inr": 355000,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Eeco 5 STR WITH A/C+HTR",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Eeco 5 STR AC CNG (O)",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Eeco 5 STR WITH A/C+HTR CNG",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Ignis",
+      "record_count": 5,
+      "support_tier": "unsupported",
+      "min_year": 2017,
+      "max_year": 2020,
+      "median_price_inr": 328000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "IGNIS DELTA 1.",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "IGNIS ALPHA 1.",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "IGNIS ALPHA 1.2 DUAL TONE",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "IGNIS DELTA 1.2 AMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Lodgy",
+      "record_count": 5,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2017,
+      "median_price_inr": 350000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Lodgy 110 PS RXL STEPWAY 8 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Lodgy 110 PS RXZ 8 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Lodgy 85 PS RXE 8 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Lodgy 85 PS RXL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Lodgy 85 PS RXZ STEPWAY 8 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "2",
+      "record_count": 4,
+      "support_tier": "unsupported",
+      "min_year": 2021,
+      "max_year": 2025,
+      "median_price_inr": 3195500,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "2 SERIES GRAN COUPE 220I M SPORT PRO",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "2 SERIES GRAN COUPE 220D M SPORT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "2 SERIES GRAN COUPE 220i M SPORT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Exter",
+      "record_count": 4,
+      "support_tier": "unsupported",
+      "min_year": 2023,
+      "max_year": 2024,
+      "median_price_inr": 647500,
+      "fuels": [
+        "CNG",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "EXTER  SX 1.2 AMT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "EXTER S 1.2 CNG MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "EXTER S 1.2 MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "EXTER SX 1.2 CNG MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Scorpio-N",
+      "record_count": 4,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2023,
+      "median_price_inr": 1763000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "SCORPIO-N Z6 DIESEL MT 2WD 7 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SCORPIO-N Z8 L DIESEL AT 2WD 7 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SCORPIO-N Z8 L DIESEL MT 2WD 7 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SCORPIO-N Z8 L PETROL AT 6 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Xylo",
+      "record_count": 4,
+      "support_tier": "unsupported",
+      "min_year": 2010,
+      "max_year": 2019,
+      "median_price_inr": 213500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Xylo D",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Xylo H4 BS IV",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Nano",
+      "record_count": 4,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2016,
+      "median_price_inr": 154500,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Nano TWIST XTA",
+          "count": 3,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Nano TWIST XT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Classic",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2014,
+      "median_price_inr": 170000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Classic LXI 1.4 DIESEL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Classic 1.4 TITANIUM DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Endeavour",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2014,
+      "median_price_inr": 500000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Endeavour 2.5L 4X2 MT",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Endeavour 2.5L 4X2 AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Ford",
+      "model": "Fiesta",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2011,
+      "median_price_inr": 144000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Fiesta Classic CLXI 1.6 PETROL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Fiesta SXI 1.4 DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Crv",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2019,
+      "median_price_inr": 601000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "CRV 2.0L I-VTEC 2WD AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "CRV 2.0L I-VTEC 2WD CVT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "CRV 2.4L 4WD AVN AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Tucson",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2024,
+      "median_price_inr": 2490000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Tucson PLATINUM 2.0 AT PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Tucson SIGNATURE 2.0 4WD AT DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Tucson SIGNATURE 2.0 AT PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Carnival",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2020,
+      "max_year": 2025,
+      "median_price_inr": 3400000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "CARNIVAL LIMOUSINE PLUS 2.2 7 STR",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "CARNIVAL LIMOUSINE 2.2 7 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Kia",
+      "model": "Syros",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2025,
+      "max_year": 2025,
+      "median_price_inr": 944999,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "SYROS  HTX 1.0 Turbo 6MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SYROS HTK (O) 1.0 Turbo 6MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "SYROS HTX Plus (O) 1.0 Turbo 7DCT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Verito",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2017,
+      "median_price_inr": 92000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Verito 1.5 D",
+          "count": 3,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Brezza",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2022,
+      "median_price_inr": 801000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "BREZZA VXI SMART HYBRID",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BREZZA ZXI",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "BREZZA ZXI + SMART HYBRID DUAL TONE",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Grand Vitara",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2023,
+      "median_price_inr": 1089000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Grand Vitara ALPHA SMART HYBRID",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Grand Vitara ALPHA SMART HYBRID ALLGRIP",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Ritz",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2013,
+      "median_price_inr": 227999,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Ritz VDI",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Ritz VXI",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Xl6",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2021,
+      "median_price_inr": 645000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "XL6 ALPHA AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "XL6 ZETA AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "XL6 ZETA MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Captur",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2018,
+      "max_year": 2018,
+      "median_price_inr": 443000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Captur RXE PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Captur RXL DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Captur RXT DIESEL DUAL TONE",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Pulse",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2013,
+      "max_year": 2015,
+      "median_price_inr": 206000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Pulse RXL PETROL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Pulse RXE DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Scala",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2013,
+      "max_year": 2017,
+      "median_price_inr": 198000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Scala RXL DIESEL",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Scala RXL PETROL AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Manza",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2012,
+      "median_price_inr": 171000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Manza AURA QUADRAJET",
+          "count": 2,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Manza AQUA QUADRAJET",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Zest",
+      "record_count": 3,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2016,
+      "median_price_inr": 259000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Zest XE PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Zest XM 75PS DIESEL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Zest XT PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "7",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2011,
+      "median_price_inr": 1104500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "7 Series 730Ld",
+          "count": 2,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "X7",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2021,
+      "median_price_inr": 6979499,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "X7 XDRIVE 30D DPE SIGNATURE",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "X7 xDrive 40i",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Mobilio",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2014,
+      "max_year": 2015,
+      "median_price_inr": 354500,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Mobilio 1.5L I-DTEC S",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Mobilio 1.5L I-VTEC S",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Alcazar",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2024,
+      "median_price_inr": 1605000,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "ALCAZAR PLATINUM(O) 6STR 1.5 AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "ALCAZAR Signature 7 STR 1.5 Turbo GDi Petrol DCT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "New",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2018,
+      "max_year": 2019,
+      "median_price_inr": 656500,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "New Elantra 2.0 SX(O) AT PETROL",
+          "count": 2,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Santro",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2011,
+      "median_price_inr": 118000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Santro Xing GL",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Santro Xing GLS",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Mahindra",
+      "model": "Xuv",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2024,
+      "max_year": 2024,
+      "median_price_inr": 914500,
+      "fuels": [
+        "Diesel",
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "XUV 3XO MX3 1.2 L TCMPFi",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "XUV 3XO MX3 Pro 1.5 Turbo Diesel",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Renault",
+      "model": "Fluence",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2012,
+      "median_price_inr": 272500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Fluence 1.5 E",
+          "count": 2,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Innova Hycross",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2024,
+      "max_year": 2024,
+      "median_price_inr": 1769999,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "INNOVA HYCROSS GX 7 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "INNOVA HYCROSS GX 8 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Jetta",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2014,
+      "median_price_inr": 366000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto",
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Jetta COMFORTLINE TDI",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Jetta HIGHLINE TDI AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Passat",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2011,
+      "max_year": 2018,
+      "median_price_inr": 877000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Passat 2.0 PD DSG",
+          "count": 1,
+          "support_tier": "unsupported"
+        },
+        {
+          "name": "Passat HIGHLINE DSG",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Tiguan",
+      "record_count": 2,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2019,
+      "median_price_inr": 1305500,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "TIGUAN HIGHLINE TDI AT",
+          "count": 2,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "X4",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2022,
+      "max_year": 2022,
+      "median_price_inr": 6425000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "X4 XDRIVE 30D M SPORT X",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "BMW",
+      "model": "Z4",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2023,
+      "max_year": 2023,
+      "median_price_inr": 8500000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Z4 M40i M sport",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Honda",
+      "model": "Elevate",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2024,
+      "max_year": 2024,
+      "median_price_inr": 1033000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "ELEVATE V CVT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Hyundai",
+      "model": "Sonata",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2012,
+      "median_price_inr": 179000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Sonata 2.4 GDI MT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "A",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2013,
+      "max_year": 2013,
+      "median_price_inr": 240000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "A Star VXI (ABS) AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Maruti",
+      "model": "Fronx",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2023,
+      "max_year": 2023,
+      "median_price_inr": 641000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "FRONX DELTA 1.2 MT PETROL",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Bolt",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2015,
+      "max_year": 2015,
+      "median_price_inr": 181000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Bolt XMS REVOTRON",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Curvv",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2024,
+      "max_year": 2024,
+      "median_price_inr": 1425000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Curvv Accomplished S 1.2 Petrol 7DCA",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Hexa",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2017,
+      "max_year": 2017,
+      "median_price_inr": 605000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Hexa XTA 4X2 6 STR",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Tata",
+      "model": "Indica",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2013,
+      "max_year": 2013,
+      "median_price_inr": 59000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Indica Vista VX QUADRAJET",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Toyota",
+      "model": "Camry",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2012,
+      "max_year": 2012,
+      "median_price_inr": 725000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "Camry 2.5L AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "Cross",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2013,
+      "max_year": 2013,
+      "median_price_inr": 329000,
+      "fuels": [
+        "Diesel"
+      ],
+      "transmissions": [
+        "Manual"
+      ],
+      "variants": [
+        {
+          "name": "Cross Polo HIGHLINE TDI",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    },
+    {
+      "brand": "Volkswagen",
+      "model": "T-Roc",
+      "record_count": 1,
+      "support_tier": "unsupported",
+      "min_year": 2019,
+      "max_year": 2019,
+      "median_price_inr": 893000,
+      "fuels": [
+        "Petrol"
+      ],
+      "transmissions": [
+        "Auto"
+      ],
+      "variants": [
+        {
+          "name": "T-ROC 1.5 TSI AT",
+          "count": 1,
+          "support_tier": "unsupported"
+        }
+      ]
+    }
+  ]
+}
